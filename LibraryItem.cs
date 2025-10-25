@@ -4,16 +4,19 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Library_Management_System
+namespace LibraryManagementSystem
 {
     public class LibraryItem
     {
         public string Title { get; set; }
         public int ItemId { get; set; }
-        public bool IsAvailable { get; set; }
+        public bool IsAvailable { get; set; } = true;
 
-        public LibraryItem()
+        public LibraryItem(string title, int itemId, bool isAvailable)
         {
+            Title = title;
+            ItemId = itemId;
+            IsAvailable = isAvailable;
         }
 
         public void DisplayInfo()

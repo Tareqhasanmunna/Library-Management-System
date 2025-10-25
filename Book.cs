@@ -4,13 +4,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Library_Management_System
+namespace LibraryManagementSystem
 {
     public class Book : LibraryItem
     {
             public string Auther { get; set; }
-        public Book()
+        public Book(string title, int itemId, string auther, bool isAvailable): base(title, itemId, isAvailable)
         {
+            Title = title;
+            ItemId = itemId;
+            IsAvailable = isAvailable;
         }
         public void DisplayInfo()
             {

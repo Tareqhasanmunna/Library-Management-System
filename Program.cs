@@ -1,32 +1,12 @@
-﻿namespace Library_Management_System
+﻿namespace LibraryManagementSystem
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Book b1 = new Book
-            {
-                ItemId = 1,
-                Title = "To Kill a Mockingbird",
-                Auther = "Harper Lee",
-                IsAvailable = true,
-            };
-        
-            Book b2 = new Book
-            {
-                ItemId = 2,
-                Title = "1984",
-                Auther = "George Orwell",
-                IsAvailable = true,
-            };
-            Magazine m1 = new Magazine
-            {
-                ItemId = 3,
-                Title = "National Geographic",
-                IssueNumber = 202,
-                IsAvailable = true,
-            };
-
+            Book b1 = new Book("The Great Gatsby", 1, "F. Scott Fitzgerald", true);
+            Book b2 = new Book("1984", 2, "George Orwell", true);
+            Magazine m1 = new Magazine("National Geographic", 3, 202, true);
             b1.DisplayInfo();
             b2.DisplayInfo();
             m1.DisplayInfo();
